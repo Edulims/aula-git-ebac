@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Eduardo
+-Profissão: Analista de infraestrutura e segurança da informação
+-Cidade: Curitiba
+-O que faz nas horas vaga: Jogar e estudar
+-Feedback sobre o curso Qualidade de Software: Achei bom, queria mais material complementar, alguns videos são rasos, e talvez seria interessante encontro marcados com o isntruturo do curso
+-Feedback sobre a plataforma de estudo da EBAC: Bem tranquila de navegar e entender
 
 Obrigado!!!
 
